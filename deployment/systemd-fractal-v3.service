@@ -1,0 +1,17 @@
+[Unit]
+Description=Fractal Explorer v3 Rust backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/html/fractals/v3/backend
+ExecStart=/usr/local/bin/fractal-v3-backend
+Restart=on-failure
+RestartSec=2
+Environment=RUST_LOG=info
+
+[Install]
+WantedBy=multi-user.target

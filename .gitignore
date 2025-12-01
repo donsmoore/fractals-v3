@@ -1,0 +1,6 @@
+/target
+backend/target
+frontend/wasm/target
+frontend/static/wasm/
+**/node_modules
+.DS_Store
